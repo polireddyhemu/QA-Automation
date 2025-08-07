@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QA Automation Test Suite" parallel="methods" thread-count="3">
+    
+    <test name="Login Tests" preserve-order="false">
+        <classes>
+            <class name="com.qaautomation.tests.LoginTest">
+                <methods>
+                    <include name="testSuccessfulLogin"/>
+                    <include name="testInvalidLogin"/>
+                    <include name="testLoginWithEmptyUsername"/>
+                    <include name="testLoginWithEmptyPassword"/>
+                    <include name="testLoginPageElements"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <test name="API Tests" preserve-order="false">
+        <classes>
+            <class name="com.qaautomation.tests.ApiTest">
+                <methods>
+                    <include name="testGetAllPosts"/>
+                    <include name="testGetPostById"/>
+                    <include name="testCreatePost"/>
+                    <include name="testUpdatePost"/>
+                    <include name="testDeletePost"/>
+                    <include name="testGetAllUsers"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite> 
